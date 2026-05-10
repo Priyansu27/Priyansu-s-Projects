@@ -20,7 +20,7 @@ export default function App() {
   setIsAnalyzing(true);
 
   try {
-    const response = await fetch("https://https://cyberbulling-detection.onrender.com/analyze", {
+    const response = await fetch("https://cyberbulling-detection.onrender.com/analyze", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
